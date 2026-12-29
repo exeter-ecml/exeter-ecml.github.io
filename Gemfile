@@ -30,6 +30,6 @@ end
 
 # Performance-booster for watching directories on Windows
 gem "wdm", "~> 0.2.0", :install_if => Gem.win_platform?
-gem 'nokogiri', '~> 1.19'
+gem 'nokogiri', '~> 1.20'
 gem 'webrick', '~> 1.9'
 gem 'faraday-retry', '~> 2.4'
